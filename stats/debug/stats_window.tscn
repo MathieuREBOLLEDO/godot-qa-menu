@@ -1,8 +1,8 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://c6mhs5txpioy0"]
 
-[ext_resource type="Script" path="res://addons/qa/stats/debug/stats_window.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://db7lj5dvfh4sf" path="res://addons/qa/stats/debug/stats_window.gd" id="1_script"]
 
-[node name="StatsWindow" type="Window"]
+[node name="StatsWindow" type="Window" unique_id=277653483]
 title = "QA : Stats"
 position = Vector2i(520, 60)
 size = Vector2i(440, 400)

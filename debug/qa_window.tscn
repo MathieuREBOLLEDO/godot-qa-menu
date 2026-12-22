@@ -1,8 +1,8 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cfk425h4si1t2"]
 
-[ext_resource type="Script" path="res://addons/qa/debug/qa_window.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://fgk7bi1gqjmh" path="res://addons/qa/debug/qa_window.gd" id="1_script"]
 
-[node name="QAWindow" type="Window"]
+[node name="QAWindow" type="Window" unique_id=98078982]
 title = "QA : Testeur de niveau"
 position = Vector2i(480, 40)
 size = Vector2i(420, 420)
